@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrowxCapital – Wealth & Investment Advisory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">GrowxCapital</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#benefits">Benefits</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Smart Investments, Trusted Growth</h2>
+      <p>Portfolio Management • Stock Market Advisory • Wealth Creation</p>
+      <a href="#contact" class="btn">Consult Our Experts</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About GrowxCapital</h2>
+      <p>
+        GrowxCapital is a leading financial services company dedicated to helping
+        individuals and businesses achieve sustainable wealth growth. We provide
+        personalized strategies, real-time insights, and transparent investment
+        solutions tailored to your goals.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section bg-light">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Portfolio Management</h3>
+          <p>Customized investment strategies to maximize returns and minimize risks.</p>
+        </div>
+        <div class="card">
+          <h3>Stock Market Advisory</h3>
+          <p>Expert insights and recommendations for smart trading and investments.</p>
+        </div>
+        <div class="card">
+          <h3>Demat & Trading Accounts</h3>
+          <p>Hassle-free account opening and management for seamless transactions.</p>
+        </div>
+        <div class="card">
+          <h3>Wealth Management</h3>
+          <p>Long-term financial planning for sustainable and consistent growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section id="benefits" class="section">
+    <div class="container">
+      <h2>Why Choose Us?</h2>
+      <ul class="benefits-list">
+        <li>✔ Personalized financial strategies</li>
+        <li>✔ Real-time market analysis</li>
+        <li>✔ Transparency & trust</li>
+        <li>✔ Long-term wealth growth</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 GrowxCapital. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
